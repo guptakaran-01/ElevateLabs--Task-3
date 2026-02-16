@@ -1,0 +1,2 @@
+Implemented Library Management System using Java Console. Implemented Student , Book Class as an enitiy and their repective Dao classes for CRUD operation . 
+Implemented Library class that issues and return books and keep the record of mapping of student to book .
